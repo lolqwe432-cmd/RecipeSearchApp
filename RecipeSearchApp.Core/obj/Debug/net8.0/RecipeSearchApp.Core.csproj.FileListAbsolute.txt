@@ -1,0 +1,12 @@
+C:\Users\pvt-9-23\source\repos\RecipeSearchApp.Core\obj\Debug\net8.0\RecipeSearchApp.Core.csproj.AssemblyReference.cache
+C:\Users\pvt-9-23\source\repos\RecipeSearchApp.Core\obj\Debug\net8.0\RecipeSearchApp.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pvt-9-23\source\repos\RecipeSearchApp.Core\obj\Debug\net8.0\RecipeSearchApp.Core.AssemblyInfoInputs.cache
+C:\Users\pvt-9-23\source\repos\RecipeSearchApp.Core\obj\Debug\net8.0\RecipeSearchApp.Core.AssemblyInfo.cs
+C:\Users\pvt-9-23\source\repos\RecipeSearchApp.Core\obj\Debug\net8.0\RecipeSearchApp.Core.csproj.CoreCompileInputs.cache
+C:\Users\pvt-9-23\source\repos\RecipeSearchApp.Core\bin\Debug\net8.0\RecipeSearchApp.Core.deps.json
+C:\Users\pvt-9-23\source\repos\RecipeSearchApp.Core\bin\Debug\net8.0\RecipeSearchApp.Core.dll
+C:\Users\pvt-9-23\source\repos\RecipeSearchApp.Core\bin\Debug\net8.0\RecipeSearchApp.Core.pdb
+C:\Users\pvt-9-23\source\repos\RecipeSearchApp.Core\obj\Debug\net8.0\RecipeSearchApp.Core.dll
+C:\Users\pvt-9-23\source\repos\RecipeSearchApp.Core\obj\Debug\net8.0\refint\RecipeSearchApp.Core.dll
+C:\Users\pvt-9-23\source\repos\RecipeSearchApp.Core\obj\Debug\net8.0\RecipeSearchApp.Core.pdb
+C:\Users\pvt-9-23\source\repos\RecipeSearchApp.Core\obj\Debug\net8.0\ref\RecipeSearchApp.Core.dll

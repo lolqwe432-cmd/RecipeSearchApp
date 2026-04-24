@@ -1,0 +1,151 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pvt-9-23\\source\\repos\\RecipeSearchApp.Tests\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C97D341D-0601-4626-9940-FB2766A63885}|RecipeSearchApp.Tests.csproj|c:\\users\\pvt-9-23\\source\\repos\\recipesearchapp.tests\\disablesdk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C97D341D-0601-4626-9940-FB2766A63885}|RecipeSearchApp.Tests.csproj|solutionrelative:disablesdk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C97D341D-0601-4626-9940-FB2766A63885}|RecipeSearchApp.Tests.csproj|c:\\users\\pvt-9-23\\source\\repos\\recipesearchapp.tests\\services\\trietests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C97D341D-0601-4626-9940-FB2766A63885}|RecipeSearchApp.Tests.csproj|solutionrelative:services\\trietests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C97D341D-0601-4626-9940-FB2766A63885}|RecipeSearchApp.Tests.csproj|c:\\users\\pvt-9-23\\source\\repos\\recipesearchapp.tests\\integration\\databaseserviceintegrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C97D341D-0601-4626-9940-FB2766A63885}|RecipeSearchApp.Tests.csproj|solutionrelative:integration\\databaseserviceintegrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C97D341D-0601-4626-9940-FB2766A63885}|RecipeSearchApp.Tests.csproj|c:\\users\\pvt-9-23\\source\\repos\\recipesearchapp.tests\\services\\stringsearchertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C97D341D-0601-4626-9940-FB2766A63885}|RecipeSearchApp.Tests.csproj|solutionrelative:services\\stringsearchertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C97D341D-0601-4626-9940-FB2766A63885}|RecipeSearchApp.Tests.csproj|c:\\users\\pvt-9-23\\source\\repos\\recipesearchapp.tests\\recipesearchapp.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C97D341D-0601-4626-9940-FB2766A63885}|RecipeSearchApp.Tests.csproj|solutionrelative:recipesearchapp.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C97D341D-0601-4626-9940-FB2766A63885}|RecipeSearchApp.Tests.csproj|c:\\users\\pvt-9-23\\source\\repos\\recipesearchapp.tests\\services\\bloomfiltertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C97D341D-0601-4626-9940-FB2766A63885}|RecipeSearchApp.Tests.csproj|solutionrelative:services\\bloomfiltertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C97D341D-0601-4626-9940-FB2766A63885}|RecipeSearchApp.Tests.csproj|c:\\users\\pvt-9-23\\source\\repos\\recipesearchapp.tests\\services\\inmemorycachetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C97D341D-0601-4626-9940-FB2766A63885}|RecipeSearchApp.Tests.csproj|solutionrelative:services\\inmemorycachetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 253,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DisableSdk.cs",
+              "DocumentMoniker": "C:\\Users\\pvt-9-23\\source\\repos\\RecipeSearchApp.Tests\\DisableSdk.cs",
+              "RelativeDocumentMoniker": "DisableSdk.cs",
+              "ToolTip": "C:\\Users\\pvt-9-23\\source\\repos\\RecipeSearchApp.Tests\\DisableSdk.cs",
+              "RelativeToolTip": "DisableSdk.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T04:44:51.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RecipeSearchApp.Tests",
+              "DocumentMoniker": "C:\\Users\\pvt-9-23\\source\\repos\\RecipeSearchApp.Tests\\RecipeSearchApp.Tests.csproj",
+              "RelativeDocumentMoniker": "RecipeSearchApp.Tests.csproj",
+              "ToolTip": "C:\\Users\\pvt-9-23\\source\\repos\\RecipeSearchApp.Tests\\RecipeSearchApp.Tests.csproj",
+              "RelativeToolTip": "RecipeSearchApp.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-24T04:23:52.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DatabaseServiceIntegrationTests.cs",
+              "DocumentMoniker": "C:\\Users\\pvt-9-23\\source\\repos\\RecipeSearchApp.Tests\\Integration\\DatabaseServiceIntegrationTests.cs",
+              "RelativeDocumentMoniker": "Integration\\DatabaseServiceIntegrationTests.cs",
+              "ToolTip": "C:\\Users\\pvt-9-23\\source\\repos\\RecipeSearchApp.Tests\\Integration\\DatabaseServiceIntegrationTests.cs",
+              "RelativeToolTip": "Integration\\DatabaseServiceIntegrationTests.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAgwDQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T04:12:31.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InMemoryCacheTests.cs",
+              "DocumentMoniker": "C:\\Users\\pvt-9-23\\source\\repos\\RecipeSearchApp.Tests\\Services\\InMemoryCacheTests.cs",
+              "RelativeDocumentMoniker": "Services\\InMemoryCacheTests.cs",
+              "ToolTip": "C:\\Users\\pvt-9-23\\source\\repos\\RecipeSearchApp.Tests\\Services\\InMemoryCacheTests.cs",
+              "RelativeToolTip": "Services\\InMemoryCacheTests.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAIQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T04:09:42.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StringSearcherTests.cs",
+              "DocumentMoniker": "C:\\Users\\pvt-9-23\\source\\repos\\RecipeSearchApp.Tests\\Services\\StringSearcherTests.cs",
+              "RelativeDocumentMoniker": "Services\\StringSearcherTests.cs",
+              "ToolTip": "C:\\Users\\pvt-9-23\\source\\repos\\RecipeSearchApp.Tests\\Services\\StringSearcherTests.cs",
+              "RelativeToolTip": "Services\\StringSearcherTests.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAgwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T04:09:20.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BloomFilterTests.cs",
+              "DocumentMoniker": "C:\\Users\\pvt-9-23\\source\\repos\\RecipeSearchApp.Tests\\Services\\BloomFilterTests.cs",
+              "RelativeDocumentMoniker": "Services\\BloomFilterTests.cs",
+              "ToolTip": "C:\\Users\\pvt-9-23\\source\\repos\\RecipeSearchApp.Tests\\Services\\BloomFilterTests.cs",
+              "RelativeToolTip": "Services\\BloomFilterTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T04:09:06.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TrieTests.cs",
+              "DocumentMoniker": "C:\\Users\\pvt-9-23\\source\\repos\\RecipeSearchApp.Tests\\Services\\TrieTests.cs",
+              "RelativeDocumentMoniker": "Services\\TrieTests.cs",
+              "ToolTip": "C:\\Users\\pvt-9-23\\source\\repos\\RecipeSearchApp.Tests\\Services\\TrieTests.cs",
+              "RelativeToolTip": "Services\\TrieTests.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAAAEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T04:08:49.916Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
